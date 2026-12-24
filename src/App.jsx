@@ -65,6 +65,15 @@ const projects = [
     description:
       "Short-form creative content combining editing, motion and visual effects.",
   },
+  {
+    number: "07",
+    title: "Promotional Video",
+    category: "VIDEO EDITING",
+    video: "/videos/Motion%20Graphic%20(11).mp4",
+    youtube: "#",
+    description:
+      "A promotional video project with engaging visuals and motion design.",
+  }
 ];
 
 // =========================
